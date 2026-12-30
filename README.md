@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DocQA
 
 [Documentation](https://lone17.github.io/docqa/)
@@ -181,3 +182,7 @@ flowchart LR
     llm --> answer
     ref --> answer
 ```
+=======
+# DOCQA
+Document question answering system - simple RAG application
+>>>>>>> 8f0b264a8592308483799bca656f5ee3671254a2
